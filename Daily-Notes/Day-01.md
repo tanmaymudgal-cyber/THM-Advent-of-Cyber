@@ -16,19 +16,20 @@ nmap -sV -sC <target-ip>
 - The OS keeps a list of everyone allowed to use the computer -> each person on the list has an account and its logs.
 - User account ---(made up of)--> username & password
 - Each account -> own files, settings, desktop
+  
 - 2 types of user accounts:
--   Standard user -> can't change how the machine is set up
--   Administrator -> gets the master key (can create, change, disable other accounts, and install software & change settings)
+  - Standard user -> can't change how the machine is set up
+  - Administrator -> gets the master key (can create, change, disable other accounts, and install software & change settings)
 
 - Groups:
-- - Standard users get assigned to "Users"
-- - Admins to "Administrators"
+  - Standard users get assigned to "Users"
+  - Admins to "Administrators"
 
 - Windows comes with 2 built-in accounts:
--   Administrator -> meant for setup and recovery
--   Guest -> occasional visitors
+  - Administrator -> meant for setup and recovery
+  - Guest -> occasional visitors
 
--   Both generally left unused. If sudden business detected, monitor it.
+  - Both generally left unused. If sudden business detected, monitor it.
 
 
 - 
