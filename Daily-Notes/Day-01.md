@@ -13,6 +13,7 @@ nmap -sV -sC <target-ip>
 
 
 ### What I learned
+----
 - The OS keeps a list of everyone allowed to use the computer -> each person on the list has an account and its logs.
 - User account ---(made up of)--> username & password
 - Each account -> own files, settings, desktop
@@ -32,9 +33,11 @@ nmap -sV -sC <target-ip>
   - Both generally left unused. If sudden business detected, should be monitored.
 
 ---- 
-\n 
-#### Checking the accounts:
 
+#### Checking the accounts:
+- 2 Useful tools to assess/monitor accounts:
+  1. Local Users and Groups {In Computer Management}
+-----
 ### Things to revisit
 - Difference between SYN scan and TCP connect scan.
 - NSE scripting engine.
