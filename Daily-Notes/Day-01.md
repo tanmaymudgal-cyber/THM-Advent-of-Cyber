@@ -21,8 +21,8 @@ nmap -sV -sC <target-ip>
 -   Administrator -> gets the master key (can create, change, disable other accounts, and install software & change settings)
 
 - Groups:
--   Standard users get assigned to "Users"
--   Admins to "Administrators"
+- - Standard users get assigned to "Users"
+- - Admins to "Administrators"
 
 - Windows comes with 2 built-in accounts:
 -   Administrator -> meant for setup and recovery
