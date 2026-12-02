@@ -13,7 +13,7 @@ nmap -sV -sC <target-ip>
 
 
 ### What I learned
---
+---
 - The OS keeps a list of everyone allowed to use the computer -> each person on the list has an account and its logs.
 - User account ---(made up of)--> username & password
 - Each account -> own files, settings, desktop
