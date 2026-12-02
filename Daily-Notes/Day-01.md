@@ -29,10 +29,9 @@ nmap -sV -sC <target-ip>
   - Administrator -> meant for setup and recovery
   - Guest -> occasional visitors
 
-  - Both generally left unused. If sudden business detected, monitor it.
+  - Both generally left unused. If sudden business detected, should be monitored.
 
-
-- 
+- ####Checking the accounts:
 
 ### Things to revisit
 - Difference between SYN scan and TCP connect scan.
