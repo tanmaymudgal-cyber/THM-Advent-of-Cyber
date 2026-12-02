@@ -1,22 +1,37 @@
-# Day XX — Network Scanning
+# Day 01 — User Accounts
 
 ### Objective
-Identify open ports and services.
+Assessing user accounts
 
 ### Commands
 nmap -sV -sC <target-ip>
 
 ### Observations
-- Port 22: SSH
-- Port 80: HTTP
-- Service version detection enabled.
-- Default scripts provided additional service information.
+- A suspicious holiday offer has emptied town, leaving behind only McSkidy to defend it.
+- SOC detects another person in the town. Could be from the town, or an intruder.
+
+
 
 ### What I learned
-- -sV identifies service versions.
-- -sC executes default NSE scripts.
-- Open ports indicate accessible network services,
-  not necessarily vulnerable services.
+- The OS keeps a list of everyone allowed to use the computer -> each person on the list has an account and its logs.
+- User account ---(made up of)--> username & password
+- Each account -> own files, settings, desktop
+- 2 types of user accounts:
+-   Standard user -> can't change how the machine is set up
+-   Administrator -> gets the master key (can create, change, disable other accounts, and install software & change settings)
+
+- Groups:
+-   Standard users get assigned to "Users"
+-   Admins to "Administrators"
+
+- Windows comes with 2 built-in accounts:
+-   Administrator -> meant for setup and recovery
+-   Guest -> occasional visitors
+
+-   Both generally left unused. If sudden business detected, monitor it.
+
+
+- 
 
 ### Things to revisit
 - Difference between SYN scan and TCP connect scan.
