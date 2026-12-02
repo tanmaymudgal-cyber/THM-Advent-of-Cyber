@@ -31,7 +31,7 @@ nmap -sV -sC <target-ip>
 
   - Both generally left unused. If sudden business detected, should be monitored.
 
-- ####Checking the accounts:
+- #### Checking the accounts:
 
 ### Things to revisit
 - Difference between SYN scan and TCP connect scan.
