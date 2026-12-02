@@ -20,9 +20,9 @@ Event Viewer: 4720, 4624
 - Built-in admin account only for emergencies. No one should be using it.
 - *Buzz: admin password still the default*
 
-
-### What I learned
 ---
+### What I learned
+
 - The OS keeps a list of everyone allowed to use the computer -> each person on the list has an account and its logs.
 - User account ---(made up of)--> username & password
 - Each account -> own files, settings, desktop
@@ -41,7 +41,6 @@ Event Viewer: 4720, 4624
 
   - Both generally left unused. If sudden business detected, should be monitored.
 
-----
 
 #### Checking the accounts:
 - 2 Useful tools to assess/monitor accounts:
@@ -54,5 +53,4 @@ Event Viewer: 4720, 4624
     
 -----
 ### Things to revisit
-- Difference between SYN scan and TCP connect scan.
-- NSE scripting engine.
+- Event Viewer IDs
