@@ -7,7 +7,7 @@
   - password managers & MFA
 
 ### Commands
-
+None
 
 ### Observations
 - Dozens of SOC alerts:
@@ -22,7 +22,35 @@
   - Age 32
   - Likes Tigers team
   - Sunsets, Bristol
-  . Match: C0co1994
+  - *Match: C0co1994*
+ 
+- Guessing Elf Jake's password:
+  - Bessie (Mustang's name, bought 4 days back)
+  - Moved to Denver recently
+  - Graduated in 2015
+  - Likes Nickels band
+  - Likes Friday pizza night
+  - **Possible Passwords:**
+    - Bessie2026
+    - Bessie26
+    - Jake2015
+    - GoNickels
+    - Nickelsforever
+    - Denver26
+   
+- Guessing Elf Priya's password:
+  - Visited Bali 2 weeks back
+  - Likes biking
+  - Likes wine, and friends (girls)
+  - married in 2019
+  - pet name -> Milo
+   
+- Guessing Elf Tom's password:
+  - Gaming
+  - New job
+  - MOvies
+  - 2011 champs
+  - coffee
 ---
 ### What I learned
 
@@ -75,4 +103,5 @@
     
 -----
 ### Things to revisit
-- 
+- Password managers
+- MFA
