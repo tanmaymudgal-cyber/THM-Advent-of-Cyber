@@ -1,7 +1,7 @@
 # Day 03 — Gone Phishing
 
 ### Objectives:
-- 
+- Understand phishing, email red flags and how to verify if the email is legitimate.
 
 
 ### Commands
@@ -34,11 +34,19 @@ None
 5. Exploit -> login credentials stolen, malware downloaded
 
 
-#### Building strong passwords:
+#### 5 Red Flags in Emails:
+1. Real sender vs display name mismatch
+2. Lookalike domains -> wareville.thm vs wareviIle.thm, wareville-hr.thm, warevile.thm
+3. Masked links -> the blue text can point anywhere
+4. Urgency & pressure -> designed to stop thinking, real organisations rarely do this.
+5. Generic greetings -> "Dear customer" means thousands of people potentially received the same email.
+   
 
-#### Password Managers:
-- 
-  #### MFA (Multi-Factor Authentication)
--     
+#### Checking the link before clicking:
+- On a desktop, hover the mouse -> address revealed in the bottom corner
+- On a mobile, long press the link -> opens it in a pop-up
+- If the request is unexpected, confirm via second channel
+  
 -----
 ### Things to revisit
+- The red flags to look for in any email.
