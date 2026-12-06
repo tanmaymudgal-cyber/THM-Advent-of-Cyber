@@ -6,11 +6,9 @@
 - Use an LLM for security research and email analysis
 
 
-### Commands
-None
-
 ---
 ### What I learned
+
 - **How LLMs Generate Text:**
   - These models are trained on billions of sentences -> recognise patterns
   - Each next word is chosen because it is the most likely, given everything that came before it.
@@ -30,6 +28,10 @@ None
   - LLMs can cause mistakes, because they look for patterns, not concrete data. An LLM can modify some text based on the next-token prediction it learnt instead of the original sentence provided to it.
 
 
+#### LLM for email analysis:
+- LLMs are applied to a wide variety of security tasks -> support research, automate routine tasks
+- 
+
 -----
 ### Things to revisit
-- The red flags to look for in any email.
+- Multi-stage prompting
