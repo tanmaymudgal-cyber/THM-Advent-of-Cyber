@@ -33,7 +33,30 @@
   5. **JavaScript:**
      - Core of the modern websites -> animations, pop-ups, sounds, notifications, interactivity
        
+#### How the website works:
+1. When a link is clicked, the browser locates the website on the web:
+  - DNS -> Translates human-readable domains into IP addresses
+2. Once IP address of the site is located by the browser, it connects to it.
+  - Both the browser and sites follow HTTP (Hyper Text Transfer Protocol)
+    - Browser starts with a request -> eg. give me the /login page
+    - The website finds the page on its server and creates a response
+    - 
+**Flow:**
+1. The URL is opened, such as https://example.com/login
+2. Browser resolves example.com to 10.10.87.42 IP
+3. Browser connects to the resolved IP address
+4. Browser gets the page from the URL: /login
+5. Browser requests the page via the HTTP protocol
+6. The website responds with the web page content
 
+
+- *HTTPS works the same, just the traffic is encrypted.*
+
+***Request Methods:***
+1. **GET:**
+   - 
+3. **POST:**
+4. **DELETE:**
 -----
 ### Things to revisit
 - Functions of HTML, CSS, JavaScript
