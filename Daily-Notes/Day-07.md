@@ -53,10 +53,11 @@
 - *HTTPS works the same, just the traffic is encrypted.*
 
 ***Request Methods:***
-1. **GET:**
-   - 
-3. **POST:**
-4. **DELETE:**
+1. **GET:** Used when a page is opened in the browser.
+2. **POST:** Used to send a form, add a comment, login
+3. **DELETE:** Used when you want to delete a comment, user, etc.
+
+   
 -----
 ### Things to revisit
 - Functions of HTML, CSS, JavaScript
