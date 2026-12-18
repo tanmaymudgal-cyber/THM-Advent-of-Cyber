@@ -14,8 +14,8 @@
     - Hyper Text Markup Language
     - Defines the structure of web pages like buttons, images
     - Wraps content in tags like < h1 >, < p >, < img >
-    - "<head>" -> for styles and JavaScript
-    - <body> -> actual content on the page
+    - < head > -> for styles and JavaScript
+    - < body > -> actual content on the page
     
   3. **CSS:**
      - Cascading Style Sheets
