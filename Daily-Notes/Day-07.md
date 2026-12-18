@@ -13,7 +13,7 @@
   1. **HTML:**
     - Hyper Text Markup Language
     - Defines the structure of web pages like buttons, images
-    - Wraps content in tags like <h1>, <p>, <img>
+    - Wraps content in tags like < h1 >, < p >, < img >
     - "<head>" -> for styles and JavaScript
     - <body> -> actual content on the page
     
