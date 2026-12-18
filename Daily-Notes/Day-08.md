@@ -23,7 +23,26 @@ None
     - Slower, more stubborn
     - Takes far longer, but guarantees to work eventually.
     - Tries every single combination, does not work on "most likely" list
-    - 
+
+#### Using Gobuster:
+- *Requirements:*
+  1. A target website
+  2. A wordlist [A text file with one name guess per line]
+ 
+- Run the search in the terminal:
+  - **gobuster dir -u http://10.49.129.230 -w /usr/share/wordlists/dirb/common.txt**
+  - *gobuster dir* -> search for hidden folders and files
+  - *-u* -> website's IP address
+  - *-w* -> wordlist location
+ 
+- Gobuster tries all the names in the wordlist and returns the names that exist.
+
+**Status Codes:**
+- 200 -> Found, open, real page to visit
+- 301 -> found, redirects to somewhere else, still worth a look
+- 403 -> found, but locked
+
+An admin login page is found.
 -----
 ### Things to revisit
 - 
