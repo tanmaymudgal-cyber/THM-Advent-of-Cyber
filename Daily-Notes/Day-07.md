@@ -5,12 +5,6 @@
 - Explore how the World Wide Web works behind the scenes
 - Investigate the URL
 
-  
-### Commands
-None
-
-### Observations
-- 
 
 ---
 ### What I learned
@@ -20,7 +14,7 @@ None
     - Hyper Text Markup Language
     - Defines the structure of web pages like buttons, images
     - Wraps content in tags like <h1>, <p>, <img>
-    - <head> -> for styles and JavaScript
+    - "<head>" -> for styles and JavaScript
     - <body> -> actual content on the page
     
   3. **CSS:**
