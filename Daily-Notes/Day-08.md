@@ -7,7 +7,9 @@
 - Find an exposed configuration file and use it to log into an admin panel
 
 ### Commands
-None
+1. gobuster dir -u http://10.49.129.230 -w /usr/share/wordlists/dirb/common.txt
+2. gobuster dir -u http://10.49.129.230 -w /usr/share/wordlists/dirb/common.txt -x env
+
 
 ---
 ### What I learned
@@ -43,6 +45,24 @@ None
 - 403 -> found, but locked
 
 An admin login page is found.
+- Still need the credentials
+- **gobuster dir -u http://10.49.129.230 -w /usr/share/wordlists/dirb/common.txt -x env**
+  - *-x env* -> try every name on the list with .env stuck on the end [config.env, backup.env]
+  - Finds .env files in the same folder
+ 
+- .env files are small settings files used by developers to store things like database logins, admin passwords. Site's own code reads them automatically.
+- Not meant to be opened by a visitor's browser, but some sit in the public folder.
+- .env files can be opened in the browser using the URL [like the hidden pages]
+- .env files may contain the credentials for the hidden pages, which can be used to gain access.
+
+
+#### Protection:
+- Never rely on a page being 'hidden'. If it exists, someone can find it.
+- A proper login should exist in front of anything sensitive
+- Remove the leftover config and backup files
+- A brute-forcing attack creates a recognising pattern of rapid requests to watch for.
+
 -----
 ### Things to revisit
-- 
+- Gobuster commands
+- Protection against brute-forcing dictionary attacks
