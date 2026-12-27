@@ -41,7 +41,7 @@ None
 Host logs tell us what happened on a machine, and network logs tell us what travelled between machines.
 
 
-<u>**Collection of Logs**</u>
+**<u>Collection of Logs</u>**
 - A small agent/forwarder on each device sends its logs to one central platform **SIEM (Security Information and Event Managament)**.
 - The SIEM lines all the records in a common format and stores them together so they can be compared. This process (of gathering) is called **log collection** or **ingestion**.
 - 
