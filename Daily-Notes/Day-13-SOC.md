@@ -1,0 +1,52 @@
+# Day 13 — SOC Fundamentals
+
+### Objectives:
+- Explain what a Security Operations Centre (SOC) does
+- Describe how a Security Information and Event Management (SIEM) system collects logs from across a network and turns them into alerts
+- Recognise host and network log sources
+- Describe the difference between an event, a log, an alert and an incident
+- Identify the source and destination in a simple network record
+- Weigh an alert against its supporting context
+- Decide when suspicious activity should be escalated, and write a clear hand-off
+
+### Commands
+None
+
+### Observations
+- A network connects devices to allow exchange of information from the *source device* to the *destination device*.
+- Every device keeps a record of what it does:
+  - Laptop notes logins
+  - Server notes opened files
+  - Town's network kit notes which connections were made. (in this case)
+
+---
+### What I learned
+
+- *Event* -> a single thing that happened on a device or a network.
+  - Eg: file opened, login, connection being made
+- *Log* -> a stored record of one or more events.
+
+#### Logs
+- Logs are scattered across devices, and all cannot be read manually. *SIEM* solves this problem.
+- 2 types of sources:
+  1. Host Sources
+     - devices themselves.
+     - The laptops, workstations, servers.
+     - Recording a sign-in, file access, etc. are **host logs**.
+  2. Network Sources
+     - Sit between the devices and monitor the traffic that passes
+     - Eg: Firewalls, proxies, DNS
+     - Recording which addresses were looked up is a **network log**.
+
+Host logs tell us what happened on a machine, and network logs tell us what travelled between machines.
+
+
+<u>**Collection of Logs**</u>
+- A small agent/forwarder on each device sends its logs to one central platform **SIEM (Security Information and Event Managament)**.
+- The SIEM lines all the records in a common format and stores them together so they can be compared. This process (of gathering) is called **log collection** or **ingestion**.
+- 
+
+
+-----
+### Things to revisit
+- 
