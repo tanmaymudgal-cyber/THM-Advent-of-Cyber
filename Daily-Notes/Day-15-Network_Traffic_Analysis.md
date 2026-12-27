@@ -57,8 +57,17 @@ None
 - The search bar at the top can be used to filter for a specific type of packets, like http.
 - A single packet does not contain the whole conversation. To read the whole conversation reassembled in plain text, right-click the packet row and choose **Follow -> HTTP Stream** (For HTTP packets). A new window appears to show the entire conversation as plain text, exactly as it was sent.
 
+<ins>Headers:</ins>
+- Every request carries a **User-Agent** header, which identifies the program that sent it.
+- Eg: User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 
+- Attackers not always bother to imitate a real browser and leave it unchanged. This can be crucial evidence to look for.
+- Some logins send their password inside a request header called *Authorization*. <ins>Filter to use: /login</ins>
+
+- Click a login request that succeeded. Open it in the details pane, find the line called Hypertext Transfer Protocol, and click the arrow to expand. Find the line called *Authorization* and open it.
+- A line appears below it called *Credentials*. The data sent in that header is in base64 format. Use text conversion tools to convert it to human-readable text.
 
 -----
 ### Things to revisit
-- 
+- Follow HTTP-stream
+- Investigating network source logs using Wireshark
