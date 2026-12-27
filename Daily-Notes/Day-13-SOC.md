@@ -41,10 +41,23 @@ None
 Host logs tell us what happened on a machine, and network logs tell us what travelled between machines.
 
 
-**<u>Collection of Logs</u>**
+<ins>**Collection of Logs**</ins>
 - A small agent/forwarder on each device sends its logs to one central platform **SIEM (Security Information and Event Managament)**.
 - The SIEM lines all the records in a common format and stores them together so they can be compared. This process (of gathering) is called **log collection** or **ingestion**.
-- 
+
+**Logs to Alerts Conversion**
+- After ingestion, SIEM correlates the logs and runs *detection rules* across them.
+- Rules define whether the activity is worth human attention. When a rule matches, the SIEM raises an alert.
+- **Alert** -> a signal that a rule has flagged selected activity for a person to check.
+  - An alert can be raised on a single event or a pattern across several events. It is a question, not a verdict.
+- **Incident** -> A security problem that has been confirmed and needs handling.
+
+**Flow:**
+1. Event (thousands a day) [recorded by a device, no judgment yet]
+2. Alert (a handful reach the queue) [Flagged by a rule, checked by an analyst]
+3. Incident (only the proven ones) [Evidence supported]
+
+- Each stage is narrower than the previous.
 
 
 -----
