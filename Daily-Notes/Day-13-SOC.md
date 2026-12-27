@@ -59,7 +59,18 @@ Host logs tell us what happened on a machine, and network logs tell us what trav
 
 - Each stage is narrower than the previous.
 
+- *Heartbeat* -> a small, regular message that tells a monitoring system that a device is still online. Missing heartbeat = alert appeared.
 
+- **Handoff** -> a short note that lets the next person (analyst) carry on without repeating the work. Includes:
+
+  - *Observation* -> the evidence that can be seen clearly.
+  - *Conclusion* -> who did it and why. Left empty if there isn't sufficient proof.
+  - Eg:
+    - Affected Asset:
+    - Useful Observation:
+    - Next Action:
 -----
 ### Things to revisit
-- 
+- Official definitions
+- Flow of an event to incident
+- Handoff contents
