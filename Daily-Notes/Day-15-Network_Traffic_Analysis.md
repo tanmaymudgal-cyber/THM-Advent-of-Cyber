@@ -1,7 +1,11 @@
 # Day 15 — Network Traffic Analysis
 
 ### Objectives:
-
+- Explain what a packet is and what a packet capture actually contains
+- Open a capture in Wireshark and read the packet list
+- Use a display filter to cut a busy capture down to only the traffic that matters
+- Follow a single conversation to read exactly what was sent, including login credentials the moment Wireshark decodes them for us
+- Spot an attacker's signature repeated across many packets
 
 ### Commands
 None
@@ -10,6 +14,37 @@ None
 
 ---
 ### What I learned
+#### <ins>Packets</ins>
+- Every time a computer sends data to another, the data gets broken up and wrapped into small chunks called packets.
+- Packets, like envelopes, have from and to addresses, and a small amount of content inside.
+- A single web page is split into smaller packets, each one sent separately, and reassembled at the other end.
+- An attacker cannot send a command without it showing up as one or more packets.
+
+- **Packet Captures:**
+  - A packet capture, often called a **PCAP**, is a file that stores every packet that crossed a network during a given window of time, in the exact order it arrived.
+  - Closest thing to CCTV footage for a network.
+  - Nothing summarised or interpreted, it is a raw recording
+  
+
+#### <ins>IP Adresses</ins>
+- Every device on the network has an IP address, like a postal address.
+- When a packet travels across the network, it carries the source and destination IPs.
+
+#### <ins>Protocols</ins>
+- Computers agree on a shared language (protocol) first before sending the data.
+1. **HTTP:** Used for loading web-based control panels.
+2. **DNS:** Used for turning domain names into IP addresses. (Network's phonebook)
+3. **TCP:**  Used as the underlying connection that carries HTTP from one end to the other.
+
+- Every packet captured tags the protocol it is using, and *Wireshark* shows that tag directly.
+
+
+#### <ins>**Wireshark**</ins>
+- Wireshark is a free tool that opens a packet capture and lays out every packet in a legible format.
+- Wireshark opens every pcap file in 3 sections:
+  1. **Packet list (top)**: one packet per row
+  2. **Packet details (bottom-left)**: All details about the above selected packet
+  3. **Packet Bytes (Bottom-right)**: the raw data behind that packet
 
 
 -----
