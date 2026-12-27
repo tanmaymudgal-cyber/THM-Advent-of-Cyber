@@ -46,6 +46,18 @@ None
   2. **Packet details (bottom-left)**: All details about the above selected packet
   3. **Packet Bytes (Bottom-right)**: the raw data behind that packet
 
+<ins>Packet List:</ins>
+1. <ls>No. -> the packet's position in the capture</ls>
+2. Time: The time at which it was captured, relative to the start.
+3. Source: The IP address that sent the packet
+4. Destination: The IP address the packet was sent to
+5. Protocol: The language the packet is speaking. Eg: HTTP or DNS
+6. Info: A short, human-readable summary of what the packet is doing.
+
+- The search bar at the top can be used to filter for a specific type of packets, like http.
+- A single packet does not contain the whole conversation. To read the whole conversation reassembled in plain text, right-click the packet row and choose **Follow -> HTTP Stream** (For HTTP packets). A new window appears to show the entire conversation as plain text, exactly as it was sent.
+
+
 
 -----
 ### Things to revisit
