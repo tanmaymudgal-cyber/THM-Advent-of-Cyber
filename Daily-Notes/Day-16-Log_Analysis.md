@@ -111,10 +111,16 @@ An attacker needs 3 things while performing an SSH brute-force attack:
 <ins>Filtering the Logs</ins>
 - Authentication logs can contain thousands of lines, which can be difficult to read manually. Therefore, investigators use command-line tools to search for useful info:
   1. **grep** -> searches and displays the lines that match the specific keyword.
-  Eg: grep " Failed password " /var/log/auth.log
-  2. 
+     - Eg: grep " Failed password " /var/log/auth.log
+     - Defenders use it to find the failed and successful attempts, and to find out whether the attacker eventually succeeded.
+     - May not provide the same visibility if keys are used instead of passwords.
+ 
+
 
 
 -----
 ### Things to revisit
-- 
+- SSH connection flow
+- Types of Authentication
+- Brute-forcing SSH
+- Spotting a brute-force attack
