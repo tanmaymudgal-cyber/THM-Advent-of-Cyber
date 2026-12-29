@@ -24,12 +24,12 @@
 - Tools read the very first few bytes of the file, which contain a hidden signature called **magic bytes or file signature**.
 - Every file begins with its own unique file signature. This helps investigators identify a file regardless of what its label says.
 
-|File Type |	Magic Bytes (Hex)	| Readable Marker
-|
-|JPEG image |	FF D8 FF |	JFIF / Exif
-|PNG image	| 89 50 4E 47 |	PNG
-|PDF document	| 25 50 44 46 |	%PDF
-ZIP archive |	50 4B 03 04	| PK
+| File Type |	Magic Bytes (Hex)	| Readable Marker |
+| ... | ... | ... |
+| JPEG image |	FF D8 FF |	JFIF / Exif |
+| PNG image	| 89 50 4E 47 |	PNG |
+| PDF document	| 25 50 44 46 |	%PDF |
+| ZIP archive |	50 4B 03 04	| PK |
 
 
  
