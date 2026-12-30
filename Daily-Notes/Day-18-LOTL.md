@@ -86,8 +86,10 @@
 - Windows & businesses use it harmlessly for backups, but attackers use it to relaunch their malware, even after a reboot or a kill.
 
 
-
-
+<ins>Clues:</ins>
+- **/tn WindowsUpdateCheck** -> task name, chosen to look boring and blend in with system processes.
+- **/ru SYSTEM** -> runs the task as SYSTEM, the most powerful account on Windows.
+- **/tr (task run)**
 
 
 -----
